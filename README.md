@@ -1,1 +1,0 @@
-# tech-ai-academy-pro
